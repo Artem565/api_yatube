@@ -1,4 +1,3 @@
-from django.urls import path
+""Маршруты приложения публикаций."""
 
-urlpatterns = [
-]
+urlpatterns = []
